@@ -1,2 +1,2 @@
-# name:Balaji.s
+# Name:Balaji.s
 # department:Ece
