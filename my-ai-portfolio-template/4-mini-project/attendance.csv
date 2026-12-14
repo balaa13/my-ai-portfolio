@@ -1,0 +1,101 @@
+student_id,section,subject,classes_held,classes_attended,remaining_classes
+STU001,B,Physics,21,9,14
+STU002,A,English,22,21,11
+STU003,A,Physics,31,19,10
+STU004,A,English,25,21,19
+STU005,D,Physics,24,23,20
+STU006,A,Physics,32,29,14
+STU007,B,Physics,31,24,14
+STU008,D,Mathematics,28,17,11
+STU009,C,Mathematics,29,22,19
+STU010,D,Mathematics,32,28,11
+STU011,C,English,35,27,20
+STU012,A,Physics,24,23,11
+STU013,A,Computer Science,27,16,13
+STU014,C,Physics,26,21,20
+STU015,C,Mathematics,29,22,13
+STU016,B,Computer Science,23,19,13
+STU017,B,Chemistry,30,22,20
+STU018,C,Computer Science,19,10,10
+STU019,C,Physics,26,15,13
+STU020,D,Physics,33,27,20
+STU021,C,English,26,16,13
+STU022,C,Physics,31,28,16
+STU023,A,Mathematics,22,18,17
+STU024,B,Computer Science,21,11,20
+STU025,D,English,20,14,16
+STU026,A,English,26,22,10
+STU027,C,Mathematics,26,26,20
+STU028,D,Mathematics,27,21,12
+STU029,A,Chemistry,26,22,12
+STU030,B,Chemistry,34,31,13
+STU031,A,English,23,19,18
+STU032,A,Chemistry,28,23,10
+STU033,B,English,27,18,10
+STU034,A,English,20,9,17
+STU035,D,English,22,12,20
+STU036,D,Physics,23,15,18
+STU037,C,Computer Science,35,35,13
+STU038,D,Mathematics,29,24,18
+STU039,C,Mathematics,25,16,11
+STU040,B,Mathematics,35,26,19
+STU041,A,Physics,20,19,20
+STU042,A,English,20,8,15
+STU043,D,Physics,25,17,20
+STU044,D,Physics,35,25,19
+STU045,B,Mathematics,33,33,16
+STU046,C,Computer Science,21,19,16
+STU047,A,Mathematics,31,26,10
+STU048,A,Physics,30,29,15
+STU049,D,Physics,24,15,18
+STU050,D,Physics,31,21,14
+STU051,A,Mathematics,20,15,18
+STU052,B,Physics,35,23,11
+STU053,B,Computer Science,31,26,17
+STU054,A,Computer Science,19,9,16
+STU055,C,Computer Science,26,26,17
+STU056,B,Physics,35,33,17
+STU057,A,Chemistry,27,18,10
+STU058,D,English,19,7,19
+STU059,A,Physics,34,24,10
+STU060,B,Computer Science,20,17,11
+STU061,A,English,21,18,13
+STU062,C,Chemistry,20,14,20
+STU063,B,Chemistry,24,22,15
+STU064,C,Computer Science,30,20,20
+STU065,A,Computer Science,28,28,11
+STU066,B,English,21,10,18
+STU067,A,Physics,26,16,15
+STU068,D,English,29,21,12
+STU069,A,English,27,24,20
+STU070,B,Chemistry,27,25,11
+STU071,B,Chemistry,21,10,18
+STU072,C,Physics,27,24,13
+STU073,C,Mathematics,26,22,17
+STU074,C,Mathematics,20,18,16
+STU075,C,Physics,18,11,12
+STU076,A,Mathematics,32,28,16
+STU077,A,Chemistry,20,19,12
+STU078,B,Mathematics,35,25,16
+STU079,C,Physics,27,20,10
+STU080,C,English,25,23,11
+STU081,B,Physics,31,28,12
+STU082,B,Chemistry,23,17,10
+STU083,B,Chemistry,31,31,20
+STU084,D,Mathematics,23,23,11
+STU085,D,Chemistry,33,24,13
+STU086,B,Mathematics,27,27,13
+STU087,C,Mathematics,24,18,15
+STU088,D,English,26,19,20
+STU089,C,Physics,28,16,11
+STU090,D,Chemistry,26,14,11
+STU091,A,Computer Science,28,22,19
+STU092,D,Mathematics,24,16,10
+STU093,B,Chemistry,34,34,18
+STU094,C,English,31,20,20
+STU095,C,English,28,26,11
+STU096,C,Computer Science,27,25,16
+STU097,B,Computer Science,27,23,12
+STU098,C,Computer Science,30,28,12
+STU099,C,Physics,35,23,14
+STU100,C,Computer Science,31,31,19
